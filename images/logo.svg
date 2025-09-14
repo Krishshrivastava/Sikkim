@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="60" viewBox="0 0 200 60">
+  <!-- Background shape -->
+  <rect width="200" height="60" rx="5" fill="transparent"/>
+  
+  <!-- Mountain silhouette -->
+  <path d="M30 45 L15 25 L45 25 Z" fill="#5c9ead"/>
+  
+  <!-- Monastery silhouette -->
+  <path d="M30 10 L40 20 L40 35 L20 35 L20 20 Z" fill="#5c9ead"/>
+  <rect x="28" y="25" width="4" height="10" fill="#f0f0f0"/>
+  <circle cx="30" cy="20" r="3" fill="#f0f0f0"/>
+  
+  <!-- Text: Monastery -->
+  <text x="60" y="30" font-family="Arial" font-weight="bold" font-size="18" fill="#333333">Monastery</text>
+  
+  <!-- Text: 360° -->
+  <text x="150" y="30" font-family="Arial" font-weight="bold" font-size="18" fill="#5c9ead">360</text>
+  <text x="178" y="25" font-family="Arial" font-weight="bold" font-size="12" fill="#5c9ead">°</text>
+</svg>
